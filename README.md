@@ -2,9 +2,9 @@
 
 <p>Unlike certifications you can prepare for entirely through independent reading, the PMI Construction Professional (PMI-CP) requires candidates to complete four designated training courses before applying. Completing those courses, however, doesn&#39;t automatically mean you&#39;re ready to handle 120 exam questions in 230 minutes.</p>
 
-<p>An experienced construction manager may understand change orders, subcontractor disputes and contractual obligations perfectly well on-site. The challenge comes when several answers appear reasonable, and you have less than two minutes to identify the most appropriate action.</p>
+<p>An experienced construction manager may understand change orders, subcontractor disputes and contractual obligations perfectly well on-site. The challenge comes when several answers seem reasonable, and you have less than two minutes to choose the best action.</p>
 
-<p>That&#39;s where your choice of preparation materials makes a difference.</p>
+<p>That&#39;s where your choice of preparation materials matters.</p>
 
 <h2>PMI-CP Study Resources at a Glance</h2>
 
@@ -155,11 +155,11 @@
 
 <p>A simulator offering 1,000 questions has limited value if most of them concentrate on general project management terminology.</p>
 
-<h2>1. Official PMI-CP Courses &mdash; The Mandatory Foundation</h2>
+<h2>Official PMI-CP Courses The Mandatory Foundation</h2>
 
 <p>The official PMI-CP training courses are the starting point for every candidate. You can complete them through PMI&#39;s self-paced learning platform or qualifying instructor-led training delivered by an Authorized Training Partner.</p>
 
-<p>PMI estimates that each self-paced module requires approximately six to ten hours, giving you a total commitment of 24&ndash;40 hours before additional revision. <a href="https://www.pmi.org/certifications/construction?trk=public_profile_see-credential&amp;utm_source=chatgpt.com">PMI</a></p>
+<p>PMI estimates that each self-paced module requires approximately six to ten hours, giving you a total commitment of 24&ndash;40 hours before additional revision.</p>
 
 <h3>What Do the Four Required PMI-CP Courses Cover?</h3>
 
@@ -257,7 +257,7 @@
 
 <p><strong>Study tip:</strong> After completing each module, create a one-page decision guide covering the triggering event, responsible party, required documentation, approval authority and appropriate next action. These notes are particularly useful during your final revision.</p>
 
-<h2>2. Third-Party PMI-CP Practice Exams and Simulators</h2>
+<h2>Third-Party PMI-CP Practice Exams and Simulators</h2>
 
 <p>For candidates who have completed the mandatory training, a well-designed exam simulator is often the most useful additional purchase.</p>
 
@@ -400,7 +400,7 @@
 
 <p><strong>The practical buying rule:</strong> Choose the provider whose&nbsp;PMI-CP sample questions teach you something useful, even when you answer correctly.</p>
 
-<h2>3. Instructor-Led PMI-CP Bootcamps and Authorized Training Partners</h2>
+<h2>Instructor-Led PMI-CP Bootcamps and Authorized Training Partners</h2>
 
 <p>Some construction professionals benefit considerably from live instruction. Others would gain more from independent study and targeted practice.</p>
 
@@ -439,7 +439,7 @@
 
 <p>Compare the total package cost carefully. You may already be paying for something included in another training product.</p>
 
-<h2>4. Are PMI-CP Exam Dumps Reliable or Risky?</h2>
+<h2>Are PMI-CP Exam Dumps Reliable or Risky?</h2>
 
 <p>PMI-CP exam dumps are a poor investment, even when they are available for free.</p>
 
@@ -512,7 +512,7 @@
 
 <p>Free practice questions can still be valuable. Their quality depends on their origin, accuracy, and educational purpose.</p>
 
-<h2>5. How to Combine PMI-CP Study Materials in Four Weeks</h2>
+<h2>How to Combine PMI-CP Study Materials in Four Weeks</h2>
 
 <p>A four-week preparation schedule is achievable for experienced construction professionals who can protect enough study time around their project commitments.</p>
 
@@ -712,7 +712,7 @@
 
 <p>You should also be able to explain your answers without relying on memorized question wording. Scoring 95% on a question bank you&#39;ve already completed several times is less informative than scoring 82% on unfamiliar, well-designed scenarios.</p>
 
-<h2>6. PMI-CP Exam Simulator Buyer&#39;s Checklist</h2>
+<h2>PMI-CP Exam Simulator Buyer&#39;s Checklist</h2>
 
 <p>Before purchasing any PMI-CP practice test, verify these four points.</p>
 
